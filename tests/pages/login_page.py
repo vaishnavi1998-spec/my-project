@@ -12,7 +12,7 @@ class LoginPage:
     def login(self, username, password):
         self.driver.find_element(*LoginPageElements.USER_NAME).send_keys(username)
         self.driver.find_element(*LoginPageElements.USER_PASSWORD).send_keys(password)
-        self.driver.find_element(*LoginPageElements.SUBMIT_BTN).click()
+        self.driver.find_element(*LoginPageElements.LOGIN).click()
 
     def get_error_text(self):
         return self.driver.find_element(*LoginPageElements.ERROR_MESSAGE).text

@@ -1,5 +1,6 @@
 {
-  "url": "https://hotspot.mamboiot-stage.balloonemm.me/v2/auth/login",
-  "user_name" : "vaishnavi.talari@ext.socialmobile.com",
-  "password" : "Inno@123"
-}
+  "url": "https://www.saucedemo.com/",
+  "user_name" : "standard_user",
+  "password" : "secret_sauce",
+  "wrong_user" : "Innominds",
+  "wrong_pass" :  "password"}

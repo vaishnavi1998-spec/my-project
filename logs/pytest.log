@@ -1,0 +1,2 @@
+INFO     mamboIot.tests.conftest:test_login.py:12 Verifying dashboard title after login
+INFO     mamboIot.tests.conftest:test_login.py:24 Test success invalid username
